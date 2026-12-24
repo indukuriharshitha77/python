@@ -42,8 +42,8 @@ print(c)
 '''
 a = 'codegnan'
 b = 34
-print=(a)
-print=(b)
+print(a)
+print(b)
 
 
 #idnetifiers-->names given to variables functions classes modules....
