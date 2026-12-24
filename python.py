@@ -40,8 +40,14 @@ a,b,v,c,n = 1,34,5.7,True,'harshitha'
 print(v)
 print(c)
 '''
-idnetifiers-->names given to variables functions classes modules....
-they also follow the rules of variables...
+a = 'codegnan'
+b = 34
+print=(a)
+print=(b)
+
+
+#idnetifiers-->names given to variables functions classes modules....
+#they also follow the rules of variables...
 
 
 
