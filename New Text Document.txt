@@ -1,5 +1,0 @@
-GIT is a version control system.
-git init- it initialize the local repo that tracks the changes --.git
-git statue - it will tell you the present status
-
-git add . - it will add the files into the folder
