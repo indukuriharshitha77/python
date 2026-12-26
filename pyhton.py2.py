@@ -61,5 +61,16 @@ e = bool (age)
 print(e)
 print(type(e))
 '''
+#float --> int,bool,complex
+a = False
+print(a)
+print(int(a))
+print(bool(a))
+print(complex(a))
 
 
+#complex --> int,float,bool
+b = 356+89j
+print(int(b.real))
+print(float(b.real))
+print(bool(b.real))
